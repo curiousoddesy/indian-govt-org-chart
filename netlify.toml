@@ -3,6 +3,9 @@
   publish = "dist"
   functions = "netlify/functions"
 
+[functions."data-api"]
+  included_files = ["public/data/accountable-india.json"]
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
